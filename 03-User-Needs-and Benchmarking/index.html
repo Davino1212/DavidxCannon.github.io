@@ -1,0 +1,2796 @@
+<!DOCTYPE html><html lang="en" class="no-js"><head>
+    
+
+<meta name="robots" content="nofollow">
+
+
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://embedded-systems-design.github.io/EGR304TeamTemplate/03-User-Needs-and%20Benchmarking/">
+      
+      
+        <link rel="prev" href="../02-Team-Organization/">
+      
+      
+        <link rel="next" href="../04-Product-Requirements/">
+      
+      
+      <link rel="icon" href="../static/logo304.png">
+      <meta name="generator" content="mkdocs-1.5.3, mkdocs-material-9.5.18">
+            
+
+    
+
+    
+      
+        <title>User Needs and Benchmarking - EGR304 Team Report Template</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.66ac8b77.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+
+
+  <link href="../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#introduction-to-the-process" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="EGR304 Team Report Template" class="md-header__button md-logo" aria-label="EGR304 Team Report Template" data-md-component="logo">
+      
+  <img src="../static/logo304.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2Z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            EGR304 Team Report Template
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              User Needs and Benchmarking
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"></path></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12Z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41Z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/embedded-systems-design/EGR304TeamTemplate" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81z"></path></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../02-Team-Organization/" class="md-tabs__link">
+        
+  
+    
+  
+  Team Organization
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active">
+      <a href="./" class="md-tabs__link">
+        
+  
+    
+  
+  User Needs and Benchmarking
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../04-Product-Requirements/" class="md-tabs__link">
+        
+  
+    
+  
+  Product Requirements
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../05-design-ideation/" class="md-tabs__link">
+        
+  
+    
+  
+  Design Ideation
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../06-team-block-diagram/" class="md-tabs__link">
+        
+  
+    
+  
+  Block Diagram and Message Structure
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../07-Software%20Proposal/" class="md-tabs__link">
+        
+  
+    
+  
+  Software Proposal
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../Appendix/" class="md-tabs__link">
+          
+  
+    
+  
+  Appendix
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="EGR304 Team Report Template" class="md-nav__button md-logo" aria-label="EGR304 Team Report Template" data-md-component="logo">
+      
+  <img src="../static/logo304.svg" alt="logo">
+
+    </a>
+    EGR304 Team Report Template
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/embedded-systems-design/EGR304TeamTemplate" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81z"></path></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Home
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02-Team-Organization/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Team Organization
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    User Needs and Benchmarking
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    User Needs and Benchmarking
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#introduction-to-the-process" class="md-nav__link">
+    <span class="md-ellipsis">
+      Introduction to the Process
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#search-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Search #1
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#selected-products" class="md-nav__link">
+    <span class="md-ellipsis">
+      Selected Products
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Selected Products">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-smart-automatic-plant-watering-system-plant-watering-devices-for-20-potted-plants-auto-drip-irrigation-system-programmable-timer-compatible-with-alexa" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Smart Automatic Plant Watering System- Plant Watering Devices for 20 Potted Plants, Auto Drip Irrigation System Programmable Timer &amp; Compatible With Alexa
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Smart Automatic Plant Watering System- Plant Watering Devices for 20 Potted Plants, Auto Drip Irrigation System Programmable Timer &amp; Compatible With Alexa">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#positive-comments" class="md-nav__link">
+    <span class="md-ellipsis">
+      Positive Comments
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#negative-comments" class="md-nav__link">
+    <span class="md-ellipsis">
+      Negative Comments
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1-biling-solar-drip-irrigation-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Biling Solar Drip Irrigation System
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Biling Solar Drip Irrigation System">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#positive-comments_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Positive Comments
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#negative-comments_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Negative Comments
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#search-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      Search #3
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#selected-products_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Selected Products
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Selected Products">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-letpot-automatic-watering-system-for-potted-plants-drip-irrigation-kit-system-smart-plant-watering-devices-for-indoor-outdoor-water-shortage-remind-ipx66" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. LetPot Automatic Watering System for Potted Plants, Drip Irrigation Kit System, Smart Plant Watering Devices for Indoor Outdoor, Water Shortage Remind, IPX66
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. LetPot Automatic Watering System for Potted Plants, Drip Irrigation Kit System, Smart Plant Watering Devices for Indoor Outdoor, Water Shortage Remind, IPX66">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#positive-comments_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Positive Comments
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#negative-comments_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Negative Comments
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#selected-products_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Selected Products
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Selected Products">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-raddy-ws-1-drip-irrigation-kit-5w-solar-powered-automatic-watering-system-easy-diy-water-timer-for-plants-on-the-balcony-gardens-and-green-house-supported-15-pots" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Raddy WS-1 Drip Irrigation Kit, 5W Solar Powered Automatic Watering System, Easy DIY Water Timer for Plants on The Balcony, Gardens, and Green House, Supported 15 Pots
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Raddy WS-1 Drip Irrigation Kit, 5W Solar Powered Automatic Watering System, Easy DIY Water Timer for Plants on The Balcony, Gardens, and Green House, Supported 15 Pots">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#positive-comments_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      Positive Comments
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#negative-comments_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      Negative Comments
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#search-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      Search #4
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#selected-products_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      Selected Products
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Selected Products">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-dual-pump-automatic-plant-waterer-indoor-self-watering-system-for-30-potted-plants-vacation-plant-watering-devices-automatic-watering-system-with-digital-programmable-water-timer" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Dual Pump Automatic Plant Waterer Indoor, Self Watering System for 30 Potted Plants, Vacation Plant Watering Devices, Automatic Watering System with Digital Programmable Water Timer
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Dual Pump Automatic Plant Waterer Indoor, Self Watering System for 30 Potted Plants, Vacation Plant Watering Devices, Automatic Watering System with Digital Programmable Water Timer">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#positive-comments_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      Positive Comments
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#negative-comments_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      Negative Comments
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#selected-products_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      Selected Products
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Selected Products">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-breeze-touch-50ft-automatic-solar-drip-irrigation-system-drip-irrigation-kit-with-12-timing-modes-supported-15-pots-indooroutdoor-irrigation-system-for-garden-balcony-patio-watering-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Breeze Touch 50FT Automatic Solar Drip Irrigation System, Drip Irrigation Kit with 12 Timing Modes, Supported 15 Pots, Indoor/Outdoor Irrigation System for Garden, Balcony &amp; Patio Watering System
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Breeze Touch 50FT Automatic Solar Drip Irrigation System, Drip Irrigation Kit with 12 Timing Modes, Supported 15 Pots, Indoor/Outdoor Irrigation System for Garden, Balcony &amp; Patio Watering System">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#positive-comments_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      Positive Comments
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#negative-comments_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      Negative Comments
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#process" class="md-nav__link">
+    <span class="md-ellipsis">
+      Process
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Process">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#user-needs-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      User Needs Table
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#device-requirements-tables" class="md-nav__link">
+    <span class="md-ellipsis">
+      Device Requirements Tables
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Device Requirements Tables">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#watering-system-pump-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      Watering System &amp; Pump Features
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#user-interface-control" class="md-nav__link">
+    <span class="md-ellipsis">
+      User Interface &amp; Control
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#alerts-monitoring" class="md-nav__link">
+    <span class="md-ellipsis">
+      Alerts &amp; Monitoring
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tubing-hoses-and-water-delivery-hardware" class="md-nav__link">
+    <span class="md-ellipsis">
+      Tubing, Hoses, and Water Delivery Hardware
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#power-energy" class="md-nav__link">
+    <span class="md-ellipsis">
+      Power &amp; Energy
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#setup-assembly" class="md-nav__link">
+    <span class="md-ellipsis">
+      Setup &amp; Assembly
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#environmental-physical-conditions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Environmental &amp; Physical Conditions
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#design-aesthetics" class="md-nav__link">
+    <span class="md-ellipsis">
+      Design &amp; Aesthetics
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#water-quality-filtration" class="md-nav__link">
+    <span class="md-ellipsis">
+      Water Quality &amp; Filtration
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#miscellaneous" class="md-nav__link">
+    <span class="md-ellipsis">
+      Miscellaneous
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04-Product-Requirements/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Product Requirements
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05-design-ideation/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Design Ideation
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06-team-block-diagram/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Block Diagram and Message Structure
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07-Software%20Proposal/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Software Proposal
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../Appendix/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Appendix
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#introduction-to-the-process" class="md-nav__link">
+    <span class="md-ellipsis">
+      Introduction to the Process
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#search-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Search #1
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#selected-products" class="md-nav__link">
+    <span class="md-ellipsis">
+      Selected Products
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Selected Products">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-smart-automatic-plant-watering-system-plant-watering-devices-for-20-potted-plants-auto-drip-irrigation-system-programmable-timer-compatible-with-alexa" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Smart Automatic Plant Watering System- Plant Watering Devices for 20 Potted Plants, Auto Drip Irrigation System Programmable Timer &amp; Compatible With Alexa
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Smart Automatic Plant Watering System- Plant Watering Devices for 20 Potted Plants, Auto Drip Irrigation System Programmable Timer &amp; Compatible With Alexa">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#positive-comments" class="md-nav__link">
+    <span class="md-ellipsis">
+      Positive Comments
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#negative-comments" class="md-nav__link">
+    <span class="md-ellipsis">
+      Negative Comments
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1-biling-solar-drip-irrigation-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Biling Solar Drip Irrigation System
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Biling Solar Drip Irrigation System">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#positive-comments_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Positive Comments
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#negative-comments_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Negative Comments
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#search-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      Search #3
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#selected-products_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Selected Products
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Selected Products">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-letpot-automatic-watering-system-for-potted-plants-drip-irrigation-kit-system-smart-plant-watering-devices-for-indoor-outdoor-water-shortage-remind-ipx66" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. LetPot Automatic Watering System for Potted Plants, Drip Irrigation Kit System, Smart Plant Watering Devices for Indoor Outdoor, Water Shortage Remind, IPX66
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. LetPot Automatic Watering System for Potted Plants, Drip Irrigation Kit System, Smart Plant Watering Devices for Indoor Outdoor, Water Shortage Remind, IPX66">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#positive-comments_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Positive Comments
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#negative-comments_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Negative Comments
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#selected-products_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Selected Products
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Selected Products">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-raddy-ws-1-drip-irrigation-kit-5w-solar-powered-automatic-watering-system-easy-diy-water-timer-for-plants-on-the-balcony-gardens-and-green-house-supported-15-pots" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Raddy WS-1 Drip Irrigation Kit, 5W Solar Powered Automatic Watering System, Easy DIY Water Timer for Plants on The Balcony, Gardens, and Green House, Supported 15 Pots
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Raddy WS-1 Drip Irrigation Kit, 5W Solar Powered Automatic Watering System, Easy DIY Water Timer for Plants on The Balcony, Gardens, and Green House, Supported 15 Pots">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#positive-comments_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      Positive Comments
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#negative-comments_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      Negative Comments
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#search-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      Search #4
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#selected-products_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      Selected Products
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Selected Products">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-dual-pump-automatic-plant-waterer-indoor-self-watering-system-for-30-potted-plants-vacation-plant-watering-devices-automatic-watering-system-with-digital-programmable-water-timer" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Dual Pump Automatic Plant Waterer Indoor, Self Watering System for 30 Potted Plants, Vacation Plant Watering Devices, Automatic Watering System with Digital Programmable Water Timer
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Dual Pump Automatic Plant Waterer Indoor, Self Watering System for 30 Potted Plants, Vacation Plant Watering Devices, Automatic Watering System with Digital Programmable Water Timer">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#positive-comments_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      Positive Comments
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#negative-comments_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      Negative Comments
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#selected-products_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      Selected Products
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Selected Products">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-breeze-touch-50ft-automatic-solar-drip-irrigation-system-drip-irrigation-kit-with-12-timing-modes-supported-15-pots-indooroutdoor-irrigation-system-for-garden-balcony-patio-watering-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Breeze Touch 50FT Automatic Solar Drip Irrigation System, Drip Irrigation Kit with 12 Timing Modes, Supported 15 Pots, Indoor/Outdoor Irrigation System for Garden, Balcony &amp; Patio Watering System
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Breeze Touch 50FT Automatic Solar Drip Irrigation System, Drip Irrigation Kit with 12 Timing Modes, Supported 15 Pots, Indoor/Outdoor Irrigation System for Garden, Balcony &amp; Patio Watering System">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#positive-comments_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      Positive Comments
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#negative-comments_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      Negative Comments
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#process" class="md-nav__link">
+    <span class="md-ellipsis">
+      Process
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Process">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#user-needs-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      User Needs Table
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#device-requirements-tables" class="md-nav__link">
+    <span class="md-ellipsis">
+      Device Requirements Tables
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Device Requirements Tables">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#watering-system-pump-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      Watering System &amp; Pump Features
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#user-interface-control" class="md-nav__link">
+    <span class="md-ellipsis">
+      User Interface &amp; Control
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#alerts-monitoring" class="md-nav__link">
+    <span class="md-ellipsis">
+      Alerts &amp; Monitoring
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tubing-hoses-and-water-delivery-hardware" class="md-nav__link">
+    <span class="md-ellipsis">
+      Tubing, Hoses, and Water Delivery Hardware
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#power-energy" class="md-nav__link">
+    <span class="md-ellipsis">
+      Power &amp; Energy
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#setup-assembly" class="md-nav__link">
+    <span class="md-ellipsis">
+      Setup &amp; Assembly
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#environmental-physical-conditions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Environmental &amp; Physical Conditions
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#design-aesthetics" class="md-nav__link">
+    <span class="md-ellipsis">
+      Design &amp; Aesthetics
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#water-quality-filtration" class="md-nav__link">
+    <span class="md-ellipsis">
+      Water Quality &amp; Filtration
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#miscellaneous" class="md-nav__link">
+    <span class="md-ellipsis">
+      Miscellaneous
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+  
+    <a href="https://github.com/embedded-systems-design/EGR304TeamTemplate/edit/main/docs/03-User-Needs-and Benchmarking.md" title="Edit this page" class="md-content__button md-icon">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4v-2m10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1 2.1 2.1Z"></path></svg>
+    </a>
+  
+  
+
+
+<!-- This is the document we are supposed to edit.. It Looks like we aren't provided with too much of the output and that's ok
+Heads up we are asked to gather 100 need statements--><h2 id="introduction-to-the-process">Introduction to the Process</h2>
+<!-- I want another place besides amazon -->
+<p>Every project starts with a problem. Typically the problem comes from a group 
+that has some use case for the product or from a varying need that isn't answered 
+by the current market. In order to make a useful item to the everyday house owner, 
+cleaner, and guardian we must search in the places where their voices can be heard. 
+This will include online shopping areas with reviews like <strong>Amazon</strong>(https:/www.amazon.com).
+We will be look for several elements for each item:</p>
+<!--Lorem markdownum gradus, qui largis, nec pater pleno: fatum. Adspexit cursus
+cur, aut in adhuc crimina **habebat**: pro.-->
+
+<ul>
+<li>Numerous positive ratings</li>
+<li>Numerous negative ratings</li>
+<li>Designed for increasing the lifespan of plants</li>
+</ul>
+<!-- Below is a template for each element
+##Search #1
+
+**Keywords:**
+
+**Search Results Link:**
+
+##Selected Products
+
+###1. Please enter name here(link)
+
+
+(name.fileType) <!please store it with a recognizable name>
+
+####Positive Comments
+| **Voice of the Customer** | **Restated Customer Need** |
+|   |1. |
+|   |2. |
+|   |3. |
+
+####Negative Comments
+| **Voice of the Customer** | **Restated Customer Need** |
+|   |1. |
+|   |2. |
+|   |3. |
+
+-->
+
+<h2 id="search-1">Search #1</h2>
+<p><strong>Keywords:</strong> "automatic water for plants"</p>
+<p><strong>Search Results Link:</strong><a href="https://www.amazon.com/s?k=automatic+water+for+plants&amp;crid=2ORM7UKIQ0AZQ&amp;sprefix=automatic+water+for+plant%2Caps%2C163&amp;ref=nb_sb_noss_1">https://www.amazon.com/s?k=automatic+water+for+plants&amp;crid=2ORM7UKIQ0AZQ&amp;sprefix=automatic+water+for+plant%2Caps%2C163&amp;ref=nb_sb_noss_1</a>;</p>
+<h2 id="selected-products">Selected Products</h2>
+<h3 id="1-smart-automatic-plant-watering-system-plant-watering-devices-for-20-potted-plants-auto-drip-irrigation-system-programmable-timer-compatible-with-alexa">1. <a href="https://a.co/d/8LSiB7Y">Smart Automatic Plant Watering System- Plant Watering Devices for 20 Potted Plants, Auto Drip Irrigation System Programmable Timer &amp; Compatible With Alexa</a></h3>
+<p>Price: $40.99</p>
+<p>Vendor: Amazon
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../SmartAutomaticPlantWateringSystemwithAlexaTimer.png" data-desc-position="bottom"><img alt="Smart Automatic Plant Watering System Amazon Picture" src="../SmartAutomaticPlantWateringSystemwithAlexaTimer.png"></a></p>
+<h4 id="positive-comments">Positive Comments</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Voice of the Customer</strong></th>
+<th style="text-align: right;"><strong>Restated Customer Need</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">"Total game-changer for plant parents! This smart watering system has been a lifesaver for my 20 plants. The programmable timer and Alexa compatibility make it super easy to use. No more over-watering or under-watering — my plants are thriving! The setup was a breeze, and the system's reliability gives me peace of mind. Highly recommend!"</td>
+<td style="text-align: right;">1. The system needs to reliably water the plant. (explicit) <br>2. App is easy to use. (explicit) <br>3. System is intuitive to understand. (latent) <br>4. Keeps plants at proper water level. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"It's adorable. I love the way it looks and the way it DID light up. Turned it on for a couple hours one day, and the next day I turned it on, left the house for 5 hours and returned to a dead battery. It's really cute, the interchangeable details are held to the sign well. The bow needed a little fluffing, but that was due to shipping. I just wish the battery in the back light lasted longer."</td>
+<td style="text-align: right;">5. Device needs to have efficient power use. (latent) <br>6. Device needs to have backup option for power. (latent)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"... This kit comes with enough drip heads for 20 plants though it would be easy to buy more. They're pretty standard. It also comes with plenty of T junctions and plugs and whatever else you'll need to build your custom setup... The water pressure is really good. I was surprised. The furthest plant I have from the tank has to be nearly 20 feet and it was already dripping before I got up to check it. The pressure is adequate for plenty of plants..."</td>
+<td style="text-align: right;">7. The device needs to have modularity. (latent) <br>8. The kit needs to have backup pieces. (latent) <br> 9. The device needs to measure water moisture in plants. (explicit) <br>10. The device needs secure non-leaking hoses. (latent)</td>
+</tr>
+</tbody>
+</table>
+<!-- help idk how to label the fourth one 
+1. is debatable-->
+
+<h4 id="negative-comments">Negative Comments</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Voice of the Customer</strong></th>
+<th style="text-align: right;"><strong>Restated Customer Need</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">"The device seems to be a great idea; however, the manufacturer provides virtually NO documentation. I also could not locate a website to ask for help. In 30 years of receiving items (books in the 90s), I have never given a rating of ONE star. Without good setup instructions, I will likely return the item for a refund and purchase another."</td>
+<td style="text-align: right;">1. Needs to have accessible documentation. (explicit) <br>2. Device needs to match presented expectation. (latent)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"This item's light timer never worked. I manually turned it on in the evening and off in the morning. After only 3 uses, it did not work at all. I replaced the batteries and it still does not work. Very disappointed in this item."</td>
+<td style="text-align: right;">3. System needs redundancy as backups. (latent) <br>4. System needs manual control options. (explicit) <br>5. Device needs to be robust. (explicit) <br>6. The device needs to alert when low on power. (explicit) <br>7. The device needs a timer function if it’s not automatic. (explicit)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="1-biling-solar-drip-irrigation-system">1. <a href="https://a.co/d/hHT844u">Biling Solar Drip Irrigation System</a></h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../BilingSolarDripIrrigationProduct.png" data-desc-position="bottom"><img alt="Biling Solar Drip Irrigation Product Picture" src="../BilingSolarDripIrrigationProduct.png"></a></p>
+<p>Price: $26.99</p>
+<p>Vendor: Amazon</p>
+<h4 id="positive-comments_1">Positive Comments</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Voice of the Customer</strong></th>
+<th style="text-align: right;"><strong>Restated Customer Need</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">This is working so well for me on my balcony. I am watering ten plants. The timer is easy to set up as well. I am north facing and the panel gets plenty of solar energy to complete daily waterings. The green bucket holds 5 gallons of water. At daily watering for 5 minutes per time, it lasts a full week. Plants are very happy in the Texas heat.</td>
+<td style="text-align: right;">1. Device needs to function over a longer duration of time. (latent) <br>2. Device must be able to withstand hot environments. (latent) <br>3. Device must be able to withstand cold environment. (latent) <br>4. Device needs minimal footprint. (latent) <br>5. The device needs to hold sufficient power. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Some very good features - Fairly intuitive to program. My only complaint would be that the pump could be stronger (it really wants to be at the same level as the plants and the water). Also the filter could be shorter so that you can get more water out of your tank before the sensor shuts it off. I'm planning on making my own tank with a cutout for the filter so that it sits lower than the bottom of the rest of the water.</td>
+<td style="text-align: right;">6. Pump needs to be able to pull water. (explicit) <br>7. Water filter needs to be efficient for size. (latent) <br>8. Water filter needs to have a small footprint. (latent) <br>9. The device needs to alert when low on water. (explicit) <br>10. The device needs to handle sub-optimal positioning to plants. (latent)</td>
+</tr>
+</tbody>
+</table>
+<h4 id="negative-comments_1">Negative Comments</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Voice of the Customer</strong></th>
+<th style="text-align: right;"><strong>Restated Customer Need</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">This product is a good concept for people with a small pot garden and no available hose outlet, such as on a patio or balcony. However, the plastic drippers are made of very soft plastic and are very difficult to insert fully into the tubing. Before they can be fully inserted, they typically bend or twist, and once that happens, they are finished. I tried warming the tubing with hot water, and gently using a heat gun, and even tried lubricating with soapy water, but nothing helped.</td>
+<td style="text-align: right;">1. The device needs to be compatible with parts. <br>2. The device needs design tolerance for material warpage and assembly. <br>3. The device needs a tool to assist difficult assembly parts.</td>
+</tr>
+<tr>
+<td style="text-align: left;">This solar drip irrigation system sounded great, but it didn’t meet my expectations. The solar panel needs full sun for a long time, or it won’t charge well. The pump is weak and couldn’t deliver water evenly to all 15 pots. The instructions were also confusing and made setup harder than it should be. It worked a little once running, but I had to keep checking on it. I gave it 2 stars because the idea is good, but the performance was not reliable.</td>
+<td style="text-align: right;">4. Device needs to evenly deliver water to setup outputs. <br>5. Device needs a way to quickly charge energy. <br>6. Setup needs to be straightforward.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="search-3">Search #3</h2>
+<p><strong>Keywords:</strong> " automatic watering system"</p>
+<p><strong>Search Results Link:</strong><a href="https://www.amazon.com/Automatic-Waterer-Watering-Vacation-Programmable/dp/B0FD9PXCB3/ref=sr_1_5_sspa?dib=eyJ2IjoiMSJ9.liy9xCm0BGiETj0-5qk2mVEvkbnp2ZBY1_ZdR9kXEQnS0-qXsHleI_I1pyB-3mGjRS4tL8AjhN5CWiQGkKdOU1Xlagv1IMw9xLkhr-eAJ7OFF6mvgjT4EyItU7tI8bGoT6gFCeQL_djg4ssVSzKp5tICby3V5rCQsSsSjfFPHm1dJI9fzLwGBuRlZoeYYj-16di9f05Y0GygEIUBxj3rb3MXtXMa8rL0iXMHpOskm1rH3zp1f3s1xN8jgxIgJv2ZsNeeUQSjKWbg9pk60vR_zGE4EAeEJGdGWo1_MpxHYCk.0jABVIHqR1bLrssOI6gR6lNCqmkxmy-JwrsJRCPm5eo&amp;dib_tag=se&amp;hvadid=694100114343&amp;hvdev=c&amp;hvexpln=67&amp;hvlocphy=9030087&amp;hvnetw=g&amp;hvocijid=14274514274227157133--&amp;hvqmt=e&amp;hvrand=14274514274227157133&amp;hvtargid=kwd-393061404842&amp;hydadcr=24601_13626756&amp;keywords=amazon+automatic+watering+system&amp;mcid=1cfe897b5b7c3d959bd696de9950e532&amp;qid=1757822468&amp;sr=8-5-spons&amp;sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&amp;psc=1">https://www.amazon.com/Automatic-Waterer-Watering-Vacation-Programmable/dp/B0FD9PXCB3/ref=sr_1_5_sspa?dib=eyJ2IjoiMSJ9.liy9xCm0BGiETj0-5qk2mVEvkbnp2ZBY1_ZdR9kXEQnS0-qXsHleI_I1pyB-3mGjRS4tL8AjhN5CWiQGkKdOU1Xlagv1IMw9xLkhr-eAJ7OFF6mvgjT4EyItU7tI8bGoT6gFCeQL_djg4ssVSzKp5tICby3V5rCQsSsSjfFPHm1dJI9fzLwGBuRlZoeYYj-16di9f05Y0GygEIUBxj3rb3MXtXMa8rL0iXMHpOskm1rH3zp1f3s1xN8jgxIgJv2ZsNeeUQSjKWbg9pk60vR_zGE4EAeEJGdGWo1_MpxHYCk.0jABVIHqR1bLrssOI6gR6lNCqmkxmy-JwrsJRCPm5eo&amp;dib_tag=se&amp;hvadid=694100114343&amp;hvdev=c&amp;hvexpln=67&amp;hvlocphy=9030087&amp;hvnetw=g&amp;hvocijid=14274514274227157133--&amp;hvqmt=e&amp;hvrand=14274514274227157133&amp;hvtargid=kwd-393061404842&amp;hydadcr=24601_13626756&amp;keywords=amazon+automatic+watering+system&amp;mcid=1cfe897b5b7c3d959bd696de9950e532&amp;qid=1757822468&amp;sr=8-5-spons&amp;sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&amp;psc=1</a>;</p>
+<h2 id="selected-products_1">Selected Products</h2>
+<h3 id="1-letpot-automatic-watering-system-for-potted-plants-drip-irrigation-kit-system-smart-plant-watering-devices-for-indoor-outdoor-water-shortage-remind-ipx66">1. <a href="https://a.co/d/0hPzhiT">LetPot Automatic Watering System for Potted Plants, Drip Irrigation Kit System, Smart Plant Watering Devices for Indoor Outdoor, Water Shortage Remind, IPX66</a></h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../LetPotAutoWateringSysforPottedPlants.jpg" data-desc-position="bottom"><img alt="LetPot Automatic Watering System Amazon Picture" src="../LetPotAutoWateringSysforPottedPlants.jpg"></a></p>
+<p>Price: $62.99</p>
+<p>Vendor: Amazon</p>
+<h4 id="positive-comments_2">Positive Comments</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Voice of the Customer</strong></th>
+<th style="text-align: right;"><strong>Restated Customer Need</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">"If I was using soil instead of DWC, the proper amount to water is even easier to determine. Great little product that makes my gardening life MUCH easier."</td>
+<td style="text-align: right;">1. The device is versatile in growing media types. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"It took about a week to get the watering levels exactly where I wanted them because while you can water multiple plants at one time, there is only one siphon from your water source. So, you have to adjust the flow for each plant accordingly. Very easily done, it just takes a little tweaking."</td>
+<td style="text-align: right;">2. The user needs precise, easily adjustable controls to calibrate watering levels across multiple outputs. (latent)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"The black tubing is nice as you don't really notice the watering system at a first glance."</td>
+<td style="text-align: right;">3. The user needs the system to blend into its environment and not be visually obtrusive. (latent)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"The trick of pre-heating the tubing in hot water made installation go much more smoothly."</td>
+<td style="text-align: right;">4. The user needs tubing that is easier to install on connectors without requiring additional tools or techniques. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"The app was easy to set up via Bluetooth. I did a one day schedule test though and it kicked off at the expected time."</td>
+<td style="text-align: right;">5. App is easy to use. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"Perfect for when I take my bonsai collection outdoors for the summer. Easy to set up, weatherproof, Wi-Fi connectivity, control with one’s phone."</td>
+<td style="text-align: right;">6. The device needs to be relocatable as plants move between indoor and outdoor environments. (latent)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"I purchased a separate 7 gallon container and hoping to be able to keep my plants alive during long stretches while I’m out of town."</td>
+<td style="text-align: right;">7. Product may not be suitable to leave for long periods of time unattended. (latent)</td>
+</tr>
+</tbody>
+</table>
+<h4 id="negative-comments_2">Negative Comments</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Voice of the Customer</strong></th>
+<th style="text-align: right;"><strong>Restated Customer Need</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">"My thumbs just felt pain trying to slide the tubing over the T connectors… this was a painful process."</td>
+<td style="text-align: right;">1. The user needs a way to attach tubing to connectors without excessive physical force or discomfort. (latent)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"It must use outdated technology, 2.4 GHz Wi-Fi rather than 5 GHz… I must send the product back."</td>
+<td style="text-align: right;">2. The device needs to be compatible with 5 GHz Wi-Fi networks commonly found in modern households. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"There is no ‘Water Shortage Remind’ as advertised… it just turns on for X-time… no monitoring."</td>
+<td style="text-align: right;">3. The user needs real-time alerts or fail-safe behaviors when water supply is insufficient. (latent)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"Product pictures show a 5 day watering cycle as an example, but I can’t find a way in the app… 4 days max."</td>
+<td style="text-align: right;">4. The user needs the ability to customize watering intervals beyond 4 days, including support for longer cycles like 5+ days. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"It works for 1–4 days for no less than 1 minute… but I need shorter."</td>
+<td style="text-align: right;">5. The user needs the ability to set watering durations shorter than one minute when needed. (latent)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"The tubing attachment to the unit and to the drip terminal… slip off during watering, flooding the plants."</td>
+<td style="text-align: right;">6. The tubing needs to be able to withstand the pressure from the pump. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"All the plants receive water when you schedule, independently of their individual needs."</td>
+<td style="text-align: right;">7. The user needs to schedule watering times and frequencies for individual plants based on their unique requirements. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"Connection with the network is very poor. Either will not connect or it will drop the connection after a couple of minutes."</td>
+<td style="text-align: right;">8. Product may not be disability friendly to all users. (latent)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"The backflow valve leaked… I had to disconnect it."</td>
+<td style="text-align: right;">9. Device needs secure non leaking hoses. (latent)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"I wish the app was integrated with Alexa."</td>
+<td style="text-align: right;">10. The user needs integration with smart home systems. (latent)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"I need to be alerted if the system fails to execute a scheduled watering."</td>
+<td style="text-align: right;">11. The user needs to be alerted if the device fails to execute a scheduled watering. (latent)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Keywords:</strong> "automatic plant waterer"</p>
+<p><strong>Search Results Link:</strong><a href="https://www.amazon.com/s?k=automatic+plant+waterer&amp;crid=3O3ZFG50ZHRH4&amp;sprefix=automatic+pl%2Caps%2C148&amp;ref=nb_sb_ss_saint-en-prefix-wq_1_12">https://www.amazon.com/s?k=automatic+plant+waterer&amp;crid=3O3ZFG50ZHRH4&amp;sprefix=automatic+pl%2Caps%2C148&amp;ref=nb_sb_ss_saint-en-prefix-wq_1_12</a>;</p>
+<h2 id="selected-products_2">Selected Products</h2>
+<h3 id="1-raddy-ws-1-drip-irrigation-kit-5w-solar-powered-automatic-watering-system-easy-diy-water-timer-for-plants-on-the-balcony-gardens-and-green-house-supported-15-pots">1. <a href="https://a.co/d/1hwOo1y">Raddy WS-1 Drip Irrigation Kit, 5W Solar Powered Automatic Watering System, Easy DIY Water Timer for Plants on The Balcony, Gardens, and Green House, Supported 15 Pots</a></h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../RaddyWS1DripIrrigationKit.png" data-desc-position="bottom"><img alt="Raddy WS-1 Drip Irrigation Kit Amazon Picture" src="../RaddyWS1DripIrrigationKit.png"></a></p>
+<h4 id="positive-comments_3">Positive Comments</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Voice of the Customer</strong></th>
+<th style="text-align: right;"><strong>Restated Customer Need</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">"The pump is very easy to set up and is working great until now."</td>
+<td style="text-align: right;">1. The device needs to be simple and intuitive to set up and use. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"Love the solar panel and how it works with the pump."</td>
+<td style="text-align: right;">2. The pump needs to deliver a strong and consistent water flow, capable of covering multiple plants. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"I put a 5 gallon bucket with 3 tablespoons of liquid fertilizer and it feeds the plants for 5 days. I have a total of 17 plants hooked up to this and it runs once a day."</td>
+<td style="text-align: right;">3. The user needs the system to safely distribute water mixed with liquid fertilizer. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"Easy to set the times too."</td>
+<td style="text-align: right;">4. The user needs an intuitive way to set watering times without technical complexity. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"I hooked it up to a 27 gallon plastic container with water… pushes water to 15+ plants."</td>
+<td style="text-align: right;">5. The user needs the system to support connection to large water containers. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"I did it by using many adjustable water flow drippers."</td>
+<td style="text-align: right;">6. The user needs per-plant flow control via adjustable drippers to match each plant’s water needs. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"The dial settings keeps it simple, easy to read, and setup."</td>
+<td style="text-align: right;">7. The user needs an interface that is easy to read and operate. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"The separate solar panel allows me to have the dial controller at a different location and protected from harsh weather."</td>
+<td style="text-align: right;">8. All system components need to perform reliably in hot or harsh weather conditions. (latent)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"The delay function lets me postpone watering if it rains."</td>
+<td style="text-align: right;">9. The user needs the option to pause or delay watering when it rains or during periods of high soil moisture. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"With features such as a programmable water timer, solar charging, and support for up to 15 pots, this kit aims to simplify plant irrigation and provide worry-free plant care."</td>
+<td style="text-align: right;">10. The user needs to trust that the system will water plants properly during travel or prolonged absence. (latent)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"From setting the start time and choosing the duration of each watering session to selecting the frequency and even adding a delay time… this system provides extensive customization options."</td>
+<td style="text-align: right;">11. The user needs to adjust watering start time, duration, and frequency based on specific plant care requirements. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"The low water level indicator and the intelligent water timer prevent pump idling or water shortage, providing worry-free plant care."</td>
+<td style="text-align: right;">12. The user needs a sealed and secure system that prevents leaks and overwatering. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"The system delivers water directly to the roots, minimizing evaporation and wastage."</td>
+<td style="text-align: right;">13. The user needs irrigation that delivers water directly to the plant roots for optimal absorption. (latent)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"The comprehensive kit allows for easy customization and adaptability to different watering needs. Even for those new to irrigation systems, the Raddy WS-1 provides a user-friendly experience."</td>
+<td style="text-align: right;">14. The user needs the product to be accessible for both beginner and advanced gardeners. (latent)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"The user needs a dependable irrigation system that balances power, ease of use, and adaptability."</td>
+<td style="text-align: right;">15. The user needs a dependable irrigation system that balances power, ease of use, and adaptability. (latent)</td>
+</tr>
+</tbody>
+</table>
+<h4 id="negative-comments_3">Negative Comments</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Voice of the Customer</strong></th>
+<th style="text-align: right;"><strong>Restated Customer Need</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">"The drippers are not good quality; two broke while I was installing them."</td>
+<td style="text-align: right;">1. The drippers need to be durable so that do not break during installation or normal use. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"The pipe is so small that the drippers are so difficult to install… and eventually can break."</td>
+<td style="text-align: right;">2. The user needs tubing that is easier to install on connectors without requiring additional tools or techniques. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"If you are using them in hot weather this plastic from the drippers are not good for it, they won’t last long."</td>
+<td style="text-align: right;">3. All system components need to perform reliably in hot or harsh weather conditions. (latent)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"This device has USB on it but it’s on the battery, not the pump… frustrating that you cannot easily swap batteries due to its housing being a custom molding."</td>
+<td style="text-align: right;">4. The user needs a battery that is easily replaceable when it reaches the end of its life. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"Two years from now when that battery fails most users will be sitting on e-waste tech."</td>
+<td style="text-align: right;">5. The user needs a sustainable design that allows failed components to be replaced. (latent)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"If the solar panel ever fails… you’d need to remove the battery, wipe all your presets, charge the battery, then put all the presets back in."</td>
+<td style="text-align: right;">6. The user needs a built-in reset or recovery mode for diagnostics without full disassembly. (latent)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="search-4">Search #4</h2>
+<p><strong>Keywords:</strong> "automatic plant watering system"</p>
+<p>Vendor: Amazon</p>
+<p>Price: $35.09</p>
+<p><strong>Search Results Link:</strong><a href="https://www.amazon.com/s?k=automatic+watering+system&amp;crid=ZUU5XN5FJMNL&amp;sprefix=automatic+watering+system%2Caps%2C293&amp;ref=nb_sb_noss_1">https://www.amazon.com/s?k=automatic+watering+system&amp;crid=ZUU5XN5FJMNL&amp;sprefix=automatic+watering+system%2Caps%2C293&amp;ref=nb_sb_noss_1</a>;</p>
+<h2 id="selected-products_3">Selected Products</h2>
+<h3 id="1-dual-pump-automatic-plant-waterer-indoor-self-watering-system-for-30-potted-plants-vacation-plant-watering-devices-automatic-watering-system-with-digital-programmable-water-timer">1. <a href="https://a.co/d/1iT5VUf">Dual Pump Automatic Plant Waterer Indoor, Self Watering System for 30 Potted Plants, Vacation Plant Watering Devices, Automatic Watering System with Digital Programmable Water Timer</a></h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../DualPumpAutoPlantWaterIndor.jpg" data-desc-position="bottom"><img alt="Dual Pump Automatic Plant Waterer Indoor, Self Watering System for 30 Potted Plants" src="../DualPumpAutoPlantWaterIndor.jpg"></a></p>
+<h4 id="positive-comments_4">Positive Comments</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Voice of the Customer</strong></th>
+<th style="text-align: right;"><strong>Restated Customer Need</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">"The need for an open bucket of water was a non-starter for me due to my curious cats and the clunky look of a bucket sitting in my living room."</td>
+<td style="text-align: right;">1. The device needs to have a closed water source. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"I decided to give this dual-pump system a try, hoping it would offer a better solution for an upcoming vacation"</td>
+<td style="text-align: right;">2. The pump needs to be reliable when user is away. (Latent)</td>
+</tr>
+<tr>
+<td style="text-align: left;">" I can run the intake tubes directly into large, sealed water jugs"</td>
+<td style="text-align: right;">3. The user needs tubes to be directly connected to water jugs. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"Powerful and Consistent: The pumps seem strong enough to push water consistently to all the plant locations I've set up."</td>
+<td style="text-align: right;">4. The user needs an water pumps to have enough power to reach entire house. (explicit)</td>
+</tr>
+</tbody>
+</table>
+<h4 id="negative-comments_4">Negative Comments</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Voice of the Customer</strong></th>
+<th style="text-align: right;"><strong>Restated Customer Need</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">"Still Timer-Based, Not Sensor-Based: My only wish for this type of system, in general, is that it would operate on soil moisture sensors instead of just a timer."</td>
+<td style="text-align: right;">1. System needs to be moisture based instead of timer based (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"Lots of Tubing to Manage: With many plants, you will inevitably have a lot of thin black tubing running around. Finding ways to route it so it looks neat and tidy takes some effort and planning."</td>
+<td style="text-align: right;">2. The user needs tubing that is easier to install and route. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"Skip: If you're looking for a truly "smart" system that uses soil moisture sensors to determine when to water."</td>
+<td style="text-align: right;">3. System is not a true smart waterer only timer based. (latent)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Keywords:</strong> "automatic irrigation system"</p>
+<p>Vendor: Amazon</p>
+<p>Price: $26.99</p>
+<p><strong>Search Results Link:</strong><a href="https://www.amazon.com/s?k=automatic+irrigation+system&amp;crid=22LM2F93T4F5Y&amp;sprefix=automatic+irrig%2Caps%2C222&amp;ref=nb_sb_ss_p13n-expert-pd-ops-ranker_2_15">https://www.amazon.com/s?k=automatic+irrigation+system&amp;crid=22LM2F93T4F5Y&amp;sprefix=automatic+irrig%2Caps%2C222&amp;ref=nb_sb_ss_p13n-expert-pd-ops-ranker_2_15</a>;</p>
+<h2 id="selected-products_4">Selected Products</h2>
+<h3 id="1-breeze-touch-50ft-automatic-solar-drip-irrigation-system-drip-irrigation-kit-with-12-timing-modes-supported-15-pots-indooroutdoor-irrigation-system-for-garden-balcony-patio-watering-system">1. <a href="https://a.co/d/bZ1iJA2">Breeze Touch 50FT Automatic Solar Drip Irrigation System, Drip Irrigation Kit with 12 Timing Modes, Supported 15 Pots, Indoor/Outdoor Irrigation System for Garden, Balcony &amp; Patio Watering System</a></h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../BreezeTouch50ftAutoIrrigation.jpg" data-desc-position="bottom"><img alt="Breeze Touch 50FT Automatic Solar Drip Irrigation System" src="../BreezeTouch50ftAutoIrrigation.jpg"></a></p>
+<h4 id="positive-comments_5">Positive Comments</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Voice of the Customer</strong></th>
+<th style="text-align: right;"><strong>Restated Customer Need</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">"This drip irrigation system has almost everything you need to set up automatic watering of pot plants."</td>
+<td style="text-align: right;">1. The device is easy to set up and use. (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">I am impressed with how easy it is to set the watering system up. The control console has two mounting holes for mounting to a wall with screws which are included "</td>
+<td style="text-align: right;">2. The system has mounting options included. (Explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">" The solar panel has several mounting options that allow you to mount it to a wall or on a stake "</td>
+<td style="text-align: right;">3. Solar panel has mounting option as well (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"There is a generous amount of irrigation tubing provided, and it was easy to cut to custom lengths for my pot plants."</td>
+<td style="text-align: right;">4. There is plenty of material provided (explicit)</td>
+</tr>
+</tbody>
+</table>
+<h4 id="negative-comments_5">Negative Comments</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Voice of the Customer</strong></th>
+<th style="text-align: right;"><strong>Restated Customer Need</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">"took a while to set up/ depending what type of setup"</td>
+<td style="text-align: right;">1. System was hard to setup (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"Can not get it to work.."</td>
+<td style="text-align: right;">2. The user was not able to get system working (explicit)</td>
+</tr>
+<tr>
+<td style="text-align: left;">"My one concern is how well it will work indoors during the winter, since we're located in MN and get a lot less sun and there will be a window involved."</td>
+<td style="text-align: right;">3. System has not been tested in colder weathers. (latent)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="process">Process</h2>
+<p>After gathering the user needs statements from these customer's who voiced their needs in regard to these products we started to group them.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../UngroupedChaosUserNeeds.jpg" data-desc-position="bottom"><img alt="Image of user needs spread out" src="../UngroupedChaosUserNeeds.jpg"></a></p>
+<p>In order to fully get the groups flushed out we decided to keep a focus on items that were relatively close to each other. That being said there were a few groups that stuck out:</p>
+<ul>
+<li>Device functional requirements.</li>
+<li>Watering system and pump features.</li>
+<li>User interface and control.</li>
+<li>Alerts and monitoring</li>
+<li>Tubing, hoses, and water delivery hardware</li>
+<li>Power and energy</li>
+<li>Setup and Assembly</li>
+<li>Environmental and physical conditions</li>
+<li>Design and Aesthetics</li>
+<li>Water quality and filtration</li>
+<li>Parts that don't match other conditions so Miscellaneous</li>
+</ul>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../GroupingsUserNeeds.jpg" data-desc-position="bottom"><img alt="Image with groups for user needs" src="../GroupingsUserNeeds.jpg"></a></p>
+<p>Next we needed to rank the requirements. For the groups we had 4 deciding factors:</p>
+<ul>
+<li>Critical to core functionality</li>
+<li>User impact and usability</li>
+<li>Technical feasibility</li>
+<li>Risk and Safety concerns</li>
+</ul>
+<p>Once the groups were organized we were able to focus on ranking the needs themselves. Since their groups were a product of their similarities we decided that it should stay similar for their rankings.</p>
+<ul>
+<li>Direct impact on system reliability and core performance
+    &gt; - Ensure the system works, water delivery is consistent, and critical alerts are in place. </li>
+<li>User safety and failure prevention
+    &gt; - Alerts for low water or power, leak prevention and system failure points.</li>
+<li>User Control and customization flexibility 
+    &gt; - Features allowing users to customize their watering schedules and control work flows.</li>
+<li>Ease of use and accessibility
+    &gt; - Items that reduce complexity, improve setup, or simplify operations.</li>
+<li>Environmental durability
+    &gt; - Ability to withstand heat, cold, and physical relocation.</li>
+<li>Convenience
+    &gt; - Ease of installation and aesthetic decisions</li>
+<li>
+<p>Redundancies and backups
+    &gt; - Backup's in case of weaker main systems. </p>
+<p>Finally we had the end result of the ranked tables which can be found below in order of the deemed most important needs to less important needs. </p>
+</li>
+</ul>
+<h4 id="user-needs-table">User Needs Table</h4>
+<p>The categories were determined based on criticality to core device function, user impact and usability, technical dependencies and feasibility, risk and safety considerations and less critical but still important aspects. We were able to narrow that down into 11 categories in no specific order. The need statments in the table below are in order of importance with most important being first per catagory. Our Team determined the ranking based on direct impact on system reliability and core performance, user safety and failure prevention, user control and customization flexibility, ease of use and accessibility, environmental resilience and durability, convenience and aesthetic features, and redundancies and backups. </p>
+<h1 id="device-requirements-tables">Device Requirements Tables</h1>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The device needs to match the presented expectation.</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>Device needs to be robust.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>Device needs to hold sufficient power.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>Device needs to be simple and intuitive to set up and use.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>System needs redundancy as backups.</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>Device needs to evenly deliver water to setup outputs.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>The pump needs to deliver a strong and consistent water flow, capable of covering multiple plants.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>Device needs to function over a longer duration of time.</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>Device needs to alert when low on power.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>Device needs to alert when low on water.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>Device needs to be relocatable as plants move between indoor and outdoor environments.</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>Device needs to handle suboptimal positioning to plants.</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>Device needs to have back up option for power.</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>Device needs a way to quickly charge energy</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>Device must be able to withstand hot environments</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>Device must be able to withstand cold environment</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>Device needs modularity</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>Device needs to have design tolerance for material warpage and assembly.</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>Device needs secure non leaking hoses.</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>Device needs to be compatible with parts.</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>Device needs to alert if the device fails to execute a scheduled watering.</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>System needs manual control options.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>Device needs a timer function if it’s not automatic.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>Device needs a tool to assist difficult assembly parts.</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>The device needs to be compatible with 5 GHz Wi-Fi networks commonly found in modern households</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>The user needs a built-in reset or recovery mode for diagnostics without full disassembly</td>
+<td>Latent</td>
+</tr>
+</tbody>
+</table>
+<h2 id="watering-system-pump-features">Watering System &amp; Pump Features</h2>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The system needs to reliably water the plants.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>Pump needs to be able to pull water</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>User needs strong enough pump to reach all plants around the house</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>The user needs the system to support connection to large water containers.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>User Needs to be able to run 5 gallon water container</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>User needs high enough water pressure</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>User needs ability to water plants while on vacation.</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>User needs ability to have two watering systems</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>The user needs the system to safely distribute water mixed with liquid fertilizer</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>User needs ability to control duration and frequency of watering times.</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>User needs automatic watering capabilities (two mentions)</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>User needs watering system to be durable and long lasting</td>
+<td>Unspecified</td>
+</tr>
+</tbody>
+</table>
+<h2 id="user-interface-control">User Interface &amp; Control</h2>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The user needs to schedule watering times and frequencies for individual plants based on their unique requirements.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>The user needs the ability to customize watering intervals beyond 4 days, including support for longer cycles like 5+ days.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>The user needs precise, easily adjustable controls to calibrate watering levels across multiple outputs.</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>The user needs an interface that is easy to read and operate.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>The user needs to adjust watering start time, duration, and frequency based on specific plant care requirements.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>The user needs the option to pause or delay watering when it rains or during periods of high soil moisture.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>The user needs an intuitive way to set watering times without technical complexity.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>User needs timers that are accurate.</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>User needs easily programmable pumps</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>User needs ability to control system for different types of plants.</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>User needs easy and simple to operate control console</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>User needs less effort required system to operate</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>User needs easy to use system</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>The user needs a dependable irrigation system that balances power, ease of use, and adaptability</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>System is intuitive to understand.</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>App is easy to use.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>The user needs a built-in reset or recovery mode for diagnostics without full disassembly</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>The user needs to set watering durations shorter than one minute when needed</td>
+<td>Latent</td>
+</tr>
+</tbody>
+</table>
+<h2 id="alerts-monitoring">Alerts &amp; Monitoring</h2>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The user needs real-time alerts or fail-safe behaviors when water supply is insufficient.</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>The device needs to alert when low on power.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>The device needs to alert when low on water.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>The user needs to be alerted if the device fails to execute a scheduled watering.</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>The device needs to measure water moisture in plants.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>User Needs sensor to be based on moisture of the soil</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>User needs sensor based system over water based system</td>
+<td>Unspecified</td>
+</tr>
+</tbody>
+</table>
+<h2 id="tubing-hoses-and-water-delivery-hardware">Tubing, Hoses, and Water Delivery Hardware</h2>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The tubing needs to be able to withstand the pressure from the pump.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>The drippers need to be durable so that do not break during installation or normal use</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>The user needs tubing that is easier to install on connectors without requiring additional tools or techniques.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>The user needs a way to attach tubing to connectors without excessive physical force or discomfort.</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>User needs easy path to route tubing</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>User needs a good amount of irrigation tubing</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>User needs ability to hide tubing for cosmetic purposes of the house.</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>The user needs a sealed and secure system that prevents leaks and overwatering.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>Device needs secure non leaking hoses.</td>
+<td>Latent</td>
+</tr>
+</tbody>
+</table>
+<h2 id="power-energy">Power &amp; Energy</h2>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Device needs to hold sufficient power.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>Device needs to have backup option for power.</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>Device needs to efficiently use power</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>Device needs a way to quickly charge energy</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>User needs a battery that is easily replaceable when it reaches the end of its life.</td>
+<td>Explicit</td>
+</tr>
+</tbody>
+</table>
+<h2 id="setup-assembly">Setup &amp; Assembly</h2>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Setup needs to be straightforward</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>User needs easy to setup watering system</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>The user needs easy setup for water pump</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>The device needs a tool to assist difficult assembly parts.</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>User needs a battery that is easily replaceable when it reaches the end of its life.</td>
+<td>Explicit</td>
+</tr>
+</tbody>
+</table>
+<h2 id="environmental-physical-conditions">Environmental &amp; Physical Conditions</h2>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Device must be able to withstand hot environments</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>Device must be able to withstand cold environment</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>All system components need to perform reliably in hot or harsh weather conditions</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>The device needs to be relocatable as plants move between indoor and outdoor environments.</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>The device needs to handle suboptimal positioning to plants.</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>The user needs the product to be accessible for both beginner and advanced gardeners</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>The user needs a sustainable design that allows failed components to be replaced</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>Product may not be suitable to leave for long periods of time unattended.</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>The product may not be disability friendly to all users.</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>The kit needs to have backup pieces.</td>
+<td>Latent</td>
+</tr>
+</tbody>
+</table>
+<h2 id="design-aesthetics">Design &amp; Aesthetics</h2>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The user needs the system to blend into its environment and not be visually obtrusive.</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>User needs Aesthetically pleasing design.</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>User needs the ability to hide tubing for cosmetic purposes of the house.</td>
+<td>Unspecified</td>
+</tr>
+</tbody>
+</table>
+<h2 id="water-quality-filtration">Water Quality &amp; Filtration</h2>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Water filter needs be efficient for size.</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>Water filter needs to have a small footprint.</td>
+<td>Latent</td>
+</tr>
+</tbody>
+</table>
+<h2 id="miscellaneous">Miscellaneous</h2>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Keeps plants at proper water level.</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>The user needs a closed water container system</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>User needs way to protect water source from outside.</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>User needs pet safe water container</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>User needs ability to mount system on wall</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>User needs ability to prop up watering system</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>Needs to have accessible documentation.</td>
+<td>Explicit</td>
+</tr>
+<tr>
+<td>The user needs irrigation that delivers water directly to the plant roots for optimal absorption</td>
+<td>Latent</td>
+</tr>
+<tr>
+<td>User needs ability to only water a handful plants without using too much water</td>
+<td>Unspecified</td>
+</tr>
+<tr>
+<td>The user needs a dependable irrigation system that balances power, ease of use, and adaptability</td>
+<td>Latent</td>
+</tr>
+</tbody>
+</table>
+<!-- The extra tabs over on the if makes it appear embedded which might be nice
+
+Possemque suos dumque. Deum recta rogantem, inquinat facta gigantas; ego nisi
+mea. Nec tamen quae gravem, potens, [cognoscendo
+scripta](http://vidit-lumine.io/sinusdeum). *Nihil ventis Aeneae* probat.
+
+1. listum primo
+
+    discusso el codex:
+
+        if (pimProgressiveMashup(recursive_upnp_barcraft, seo) == file.station_leaf(
+                optical + 1, compact_docking)) {
+            rt_programming_system(udpScraping, marketRegularMetal,
+                    threadingNuiRoom);
+            vlogVaporwarePage += 5 + xhtmlDiskReader;
+            access.kbps_footer.dialogZettabyte(3, cloud_midi_spoofing, ipad_macro);
+        }
+        if (maskProcessorKbps(programming, user, cache_web) >= file *
+                publishingDual) {
+            hibernate.flash_network -= 4;
+            bar = goodput_flash;
+            streaming = voip_flatbed - 1;
+        } else {
+            clipCd(jquery, 55 - -1, touchscreen);
+            plagiarism_command_e = cleanHardIcio;
+            recursion = checksum;
+        }
+        clock(roomCaptcha, 2);
+
+2. listum secundum
+
+    > warningum alertum
+
+3. listum adnauseum
+
+## Pondus ante Ialysios vultu exasperat loqui sanguine
+
+Iacere non, quis nimbis. Dumque tibi minora clamabat contigit vacant, sepulcro
+coniugis quae; mihi! Solent adeste faventibus, perque penates, currere in quater
+Odrysius ferro, vota, vero mittat crinibus, quae. Hanc mundi, ipse vultu voce
+sub quae heros forsitan imagine in tecum Cephalus? Formosissimus vela; vapore
+oris, aera, utendum ostendisse regnum Centaurorum elice.
+
+    if (searchVrmlCpm <= traceroute) {
+        bittorrentExbibyte = del;
+        fsb_left = -2 + lifoTypeSpam;
+        sync.bcc(errorAtm(66, boot, link), meta_personal_hdd, leak.leopard(3,
+                scsi_logic_interpreter, multithreading));
+    } else {
+        pumCcdInbox = access;
+    }
+    w = vpi_computer(wrap_market(isp_gbps, ipvBsodQuery)) - search_name_sector;
+    if (linkedinBankruptcy(newsgroupFlowchartDisk(scareware_burn, aiffSequence),
+            userTimeChecksum(disk))) {
+        fifo_optic_dual(4, method_ajax_hyperlink + adware_gigahertz,
+                tag_rootkit_output);
+    }
+    if (memory.fsb(client_template, typeface_memory_bridge) < newbie_socket_gif(
+            storageModemDrive, kilohertz_yottabyte_middleware)) {
+        dimm.dvd_character.hover(hibernate);
+        exif = unmountVirusRss * 5;
+    } else {
+        localhost_adapter += character_olap_white;
+        subnet(internal_dongle + card);
+    }
+    var hibernateAlert = formatCmsCompression(1 / and_tcp + 5);
+
+Miserande evanida amanti, succiduo, dare mihi quid amnis venit Rhadamanthus.
+Tamen aer Sirenum cadunt fallacis tundit, Aquilonem, capiam nec soleat hic
+auctor eodem **undique collectum ferrugine**. Femina telum, deam saepe piceis,
+ille spisso suam genitorque regia invictus Hactenus esset quoque equina.
+Accepisse viam nunc uberior vix maxima libera locutum munus eminet moresque di
+ingentia non. -->
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12Z"></path></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer">
+        
+          
+          <a href="../02-Team-Organization/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Team Organization">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12Z"></path></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Team Organization
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../04-Product-Requirements/" class="md-footer__link md-footer__link--next" aria-label="Next: Product Requirements">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Product Requirements
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11H4Z"></path></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2025 team-name-here
+    </div>
+  
+  
+</div>
+      
+        <div class="md-social">
+  
+    
+    
+    
+    
+    <a href="/2025_fall" target="_blank" rel="noopener" title="2023 Site" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M64 464c-8.8 0-16-7.2-16-16V64c0-8.8 7.2-16 16-16h160v80c0 17.7 14.3 32 32 32h80v288c0 8.8-7.2 16-16 16H64zM64 0C28.7 0 0 28.7 0 64v384c0 35.3 28.7 64 64 64h256c35.3 0 64-28.7 64-64V154.5c0-17-6.7-33.3-18.7-45.3l-90.6-90.5C262.7 6.7 246.5 0 229.5 0H64zm97 289c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0L79 303c-9.4 9.4-9.4 24.6 0 33.9l48 48c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-31-31 31-31zm96-34c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l31 31-31 31c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0l48-48c9.4-9.4 9.4-24.6 0-33.9l-48-48z"></path></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "toc.follow", "navigation.top", "navigation.path", "navigation.indexes", "navigation.prune", "content.action.edit", "navigation.footer"], "search": "../assets/javascripts/workers/search.b8dbb3d2.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.3220b9d7.min.js"></script>
+      
+        <script src="../javascripts/mathjax.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>
